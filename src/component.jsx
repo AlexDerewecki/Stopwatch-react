@@ -49,7 +49,6 @@ function Stopwatch(){
 
         return `${hours}:${minutes}:${seconds}:${miliseconds}`
     }
-
     return(
     <div id="container">
         <div>{formatTime()}</div>
@@ -58,7 +57,6 @@ function Stopwatch(){
             <button onClick={stop}>Stop</button>
             <button onClick={reset}>Reset</button>
         </div>
-    </div>)
-    
+    </div>)    
 }
 export default Stopwatch
