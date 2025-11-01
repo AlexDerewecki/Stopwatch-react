@@ -1,0 +1,21 @@
+body{
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+
+}
+
+#container{
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: 200px;
+  border: 2px solid;
+  background-color: antiquewhite;
+}
+
+
+
